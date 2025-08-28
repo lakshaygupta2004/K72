@@ -18,7 +18,7 @@ It delivers an **immersive digital experience** with smooth motion, bold visuals
 
 ## 🖥️ Demo
 
-👉 [Live Preview]()  
+👉 [Live Preview](https://k72-creative-website.vercel.app/)  
 
 ---
 
